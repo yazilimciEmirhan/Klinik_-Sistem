@@ -18,14 +18,6 @@ Java (Swing) + MySQL ile geliştirilmiş, MHRS'nin randevu mantığından esinle
   - Doktor (Tamamlandı / Gelmedi işaretleme)
   - Yönetici (hastane, hekim ve klinik yönetimi)
 
-## Çalıştırma
-1. MySQL'i başlat: `C:\Users\mutluhan.cosar\mysql\mysql-baslat.bat`
-   (Bilgisayar yeniden açıldığında bir kez çalıştırmak yeterli. Durdurmak için `mysql-durdur.bat`.)
-2. Eclipse'te `src/com/klinik/Uygulama.java` → sağ tık → **Run As → Java Application**
-
-Veritabanını ilk haline döndürmek için `sunum\veritabanini-sifirla.bat` dosyasını çalıştırın.
-Örnek randevular sıfırlama gününe göre oluşturulur. MySQL root şifresi `db.properties` dosyasındadır.
-
 ## Test kullanıcıları
 | Rol      | Giriş (TC / kullanıcı adı) | Şifre     |
 |----------|----------------------------|-----------|
@@ -44,8 +36,6 @@ Veritabanını ilk haline döndürmek için `sunum\veritabanini-sifirla.bat` dos
 | `ui.bilesen`| Yeniden kullanılan bileşenler: `TakvimPaneli`, `SaatSecici`, `SecimKutusu<T>`, `Kart`, `Tablo`, `Buton`... |
 | `ui.tema`   | Renkler, yazı tipleri ve Swing görünüm ayarları. |
 
-## Sunum
-Adım adım sunum senaryosu ve SQL kanıt sorguları `sunum/` klasöründe (`SUNUM.md`).
 
 ## Kullanılan bileşenler
 - Java 25 (Eclipse ile gelen JDK)
