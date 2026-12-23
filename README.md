@@ -39,5 +39,4 @@ Java (Swing) + MySQL ile geliştirilmiş, MHRS'nin randevu mantığından esinle
 
 ## Kullanılan bileşenler
 - Java 25 (Eclipse ile gelen JDK)
-- MySQL 8.4.9: `C:\Users\mutluhan.cosar\mysql`
 - MySQL Connector/J 26.10.0: `lib/` klasöründe, Build Path'e ekli
